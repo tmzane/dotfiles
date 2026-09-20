@@ -5,8 +5,6 @@ brew "bat"
 brew "bear"
 # New way of working with Protocol Buffers
 brew "buf"
-# Create and run Linux containers using lightweight virtual machines
-brew "container"
 # Debugger for the Go programming language
 brew "delve"
 # Diff that understands syntax
@@ -43,8 +41,6 @@ brew "kubernetes-cli"
 brew "less"
 # Postgres C API library
 brew "libpq", link: true
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.14"
 # Next-gen compiler infrastructure
 brew "llvm"
 # Language Server for the Lua language
@@ -61,10 +57,14 @@ brew "protobuf"
 brew "protoc-gen-go"
 # Protoc plugin that generates code for gRPC-Go clients
 brew "protoc-gen-go-grpc"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Extremely fast Python linter, written in Rust
 brew "ruff"
+# Experimental Rust compiler front-end for IDEs
+brew "rust-analyzer"
 # Static analysis and lint tool, for (ba)sh scripts
 brew "shellcheck"
 # Cross-shell prompt for astronauts
@@ -81,6 +81,10 @@ brew "tree-sitter-cli"
 brew "ty"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Internet file retriever
+brew "wget"
+# Flash ZSA keyboards from your terminal
+brew "zapp"
 # Programming language designed for robustness, optimality, and clarity
 brew "zig"
 # Language Server for Zig
@@ -89,17 +93,16 @@ brew "zls"
 brew "karinushka/paneru/paneru", trusted: true
 # Application launcher and productivity software
 cask "alfred"
+cask "container"
 cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Keyboard customiser
 cask "karabiner-elements"
-# ZSA keyboard firmware flasher
-cask "keymapp"
 # Web browser
 cask "librewolf"
-# Open-source firewall to block unknown outgoing connections
-cask "lulu"
+# Utility to extend trackpad functionality
+cask "middleclick"
 # Free and open-source RSS reader
 cask "netnewswire"
 # Music streaming service
@@ -108,8 +111,6 @@ cask "spotify"
 cask "steam"
 # Real time file synchronisation software
 cask "syncthing-app"
-# Messaging app with a focus on speed and security
-cask "telegram"
 # Web browser focusing on security
 cask "tor-browser"
 # Open-source BitTorrent client
@@ -118,5 +119,3 @@ cask "transmission"
 cask "utm"
 # Multimedia player
 cask "vlc"
-# Network protocol analyzer
-cask "wireshark-app"
