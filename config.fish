@@ -32,7 +32,7 @@ bind --mode insert  ctrl-r _fuzzy_history
 
 # Setup aliases.
 alias cat 'bat'
-alias top 'htop'
+alias top 'btm --theme=default-light'
 alias vim 'nvim'
 alias fd  'LS_COLORS="" command fd' # https://github.com/sharkdp/fd/issues/1031
 
