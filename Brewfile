@@ -1,8 +1,9 @@
-tap "karinushka/paneru"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Generate compilation database for clang tooling
 brew "bear"
+# Yet another cross-platform graphical process/system monitor
+brew "bottom"
 # New way of working with Protocol Buffers
 brew "buf"
 # Debugger for the Go programming language
@@ -31,8 +32,6 @@ brew "gopls"
 brew "graphviz"
 # Like cURL, but for gRPC
 brew "grpcurl"
-# Improved top (interactive process viewer)
-brew "htop"
 # Git-compatible distributed version control system
 brew "jj"
 # Kubernetes command-line interface
@@ -51,6 +50,8 @@ brew "mysql-client", link: true
 brew "neovim"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
+# Sliding, tiling window manager for MacOS
+brew "paneru"
 # Protocol buffers (Google's data interchange format)
 brew "protobuf"
 # Go support for Google's protocol buffers
@@ -58,7 +59,7 @@ brew "protoc-gen-go"
 # Protoc plugin that generates code for gRPC-Go clients
 brew "protoc-gen-go-grpc"
 # Interpreted, interactive, object-oriented programming language
-brew "python@3.14"
+brew "python@3.15"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Extremely fast Python linter, written in Rust
@@ -69,8 +70,8 @@ brew "rust-analyzer"
 brew "shellcheck"
 # Cross-shell prompt for astronauts
 brew "starship"
-# Simplified and community-driven man pages
-brew "tldr"
+# Official tldr client written in Rust
+brew "tlrc"
 # Program that allows you to count code, quickly
 brew "tokei"
 # Display directories as trees (with optional color/HTML output)
@@ -89,11 +90,10 @@ brew "zapp"
 brew "zig"
 # Language Server for Zig
 brew "zls"
-# Sliding, tiling window manager for MacOS
-brew "karinushka/paneru/paneru", trusted: true
 # Application launcher and productivity software
 cask "alfred"
 cask "container"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -107,8 +107,6 @@ cask "middleclick"
 cask "netnewswire"
 # Music streaming service
 cask "spotify"
-# Video game digital distribution service
-cask "steam"
 # Real time file synchronisation software
 cask "syncthing-app"
 # Web browser focusing on security
